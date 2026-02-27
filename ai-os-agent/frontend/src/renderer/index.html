@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI OS Agent</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">AI OS Agent</div>
+      <button class="close-btn" id="closeBtn">×</button>
+    </div>
+
+    <div class="input-section">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="commandInput"
+          placeholder="Type your command..."
+          autocomplete="off"
+        />
+        <button class="voice-btn" id="voiceBtn">🎤</button>
+      </div>
+      <div class="row">
+        <label class="checkbox">
+          <input type="checkbox" id="includeScreenshot" />
+          <span>Include screenshot context</span>
+        </label>
+      </div>
+      <button class="send-btn" id="sendBtn">Execute</button>
+    </div>
+
+    <div class="status" id="status">
+      <div class="status-icon">⚡</div>
+      <div class="status-text">Ready</div>
+    </div>
+
+    <div class="output" id="output">
+      <div class="welcome-message">
+        <h3>Welcome to AI OS Agent</h3>
+        <p>Try commands like:</p>
+        <ul>
+          <li>"Find all PDFs in Downloads and move them to Documents"</li>
+          <li>"Open Chrome"</li>
+          <li>"Set volume to 50%"</li>
+          <li>"Create a folder called ProjectFiles"</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button class="footer-btn" id="historyBtn">History</button>
+      <button class="footer-btn" id="workflowsBtn">Workflows</button>
+      <button class="footer-btn" id="settingsBtn">Settings</button>
+    </div>
+
+    <script src="app.js"></script>
+  </div>
+</body>
+</html>
