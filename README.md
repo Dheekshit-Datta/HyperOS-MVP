@@ -352,3 +352,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [Report Bug](https://github.com/yourusername/HyperOS-MVP/issues) · [Request Feature](https://github.com/yourusername/HyperOS-MVP/issues)
 
 </div>
+#   c l u s t e r - M V P  
+ 
